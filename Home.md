@@ -1,3 +1,2 @@
-Welcome to the NW-Specialist wiki!
-
-[[LANとIPアドレス]]
+* [[LANとIPアドレス]]
+* [[スイッチ]]
